@@ -35,7 +35,7 @@ The Arduino first receives the ‘k’ and decodes it and reads two more bytes (
 
 When Arduino Mega receives serial data from Matlab it decodes the first byte of the data as follows. Depending on the byte it proceeds with further reads and processing.
 
-`
+
 // valve control
             if (inChar == 'k')
             {
@@ -67,12 +67,13 @@ When Arduino Mega receives serial data from Matlab it decodes the first byte of 
               }
               return;
             }
-`
+
 
 5. Arduino LED panel operation
 The system uses three Adafruit_IS31FL3731 LED light panels. These panels contain 16 rows and 9 columns of LED’s. Each LED can be turned on or off individually. The panels contain 8 pages of memory, i.e. 8 grids of patterns can be saved and controlled as pages of patterns.
 
 Here is one example of how to initialize the left LED panel for use.
+`
 ////left panel
   write_panel_pageL(6,9,ystart,ystop,0,light_pattern_brightness); 
   write_panel_pageL(12,15,ystart,ystop,1,light_pattern_brightness); 
@@ -82,7 +83,7 @@ Here is one example of how to initialize the left LED panel for use.
   write_panel_pageL(0,3,ystart,ystop,5,light_pattern_brightness);     
   write_panel_pageL(0,15,0,ystop,6,0); // small panel
   write_panel_pageL(0,15,0,ystop,pg_dark,0); //dark
-
+`
 Where:
 light_pattern_brightness contains the brightness value
 pg_small = 3, the page number for a small pattern
