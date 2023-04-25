@@ -23,7 +23,9 @@ To run the software without having to install MATLAB, first install the MATLAB R
 
 4. Example MATLAB to Arduino MEGA communication
 To instruct the Arduino Mega to open Valve C use the following command:
-write(arduino,['k' 1 1] “uint8”);
+
+`write(arduino,['k' 1 1] “uint8”);`
+
 This writes 3 bytes to the Arduino serial port:
 ‘k’   	to indicate that this is a valve operation
 1	to indicate that it is the Center valve
@@ -33,37 +35,37 @@ The Arduino first receives the ‘k’ and decodes it and reads two more bytes (
 
 When Arduino Mega receives serial data from Matlab it decodes the first byte of the data as follows. Depending on the byte it proceeds with further reads and processing.
 
-// valve control
-            if (inChar == 'k')
-            {
-              while (!Serial.available()) {}
-              temp_byte = Serial.read();
-              while (!Serial.available()) {}
-              temp_byte1 = Serial.read();
+`// valve control`
+            `if (inChar == 'k')`
+            `{`
+              `while (!Serial.available()) {}`
+              `temp_byte = Serial.read();`
+              `while (!Serial.available()) {}`
+              `temp_byte1 = Serial.read();`
               
-              if (temp_byte == 0)   // 0 is left valve
-              {
-                if (temp_byte1 == 1)
-                  digitalWrite(RewardL, HIGH);
-                  else
-                  digitalWrite(RewardL, LOW);
-              }
-              else if (temp_byte == 1)   // 1 is center valve
-              {
-                if (temp_byte1 == 1)
-                  digitalWrite(RewardC, HIGH);
-                  else
-                  digitalWrite(RewardC, LOW);
-              }
-              else     // 2 is right valve
-              {
-                if (temp_byte1 == 1)
-                  digitalWrite(RewardR, HIGH);
-                  else
-                  digitalWrite(RewardR, LOW);
-              }
-              return;
-            }
+              `if (temp_byte == 0)   // 0 is left valve`
+              `{`
+                `if (temp_byte1 == 1)`
+                  `digitalWrite(RewardL, HIGH);`
+                  `else`
+                  `digitalWrite(RewardL, LOW);`
+              `}`
+              `else if (temp_byte == 1)   // 1 is center valve`
+              `{`
+                `if (temp_byte1 == 1)`
+                  `digitalWrite(RewardC, HIGH);`
+                  `else`
+                  `digitalWrite(RewardC, LOW);`
+              `}`
+              `else     // 2 is right valve`
+              `{`
+                `if (temp_byte1 == 1)`
+                  `digitalWrite(RewardR, HIGH);`
+                  `else`
+                  `digitalWrite(RewardR, LOW);`
+              `}`
+              `return;`
+            `}`
 
 5. Arduino LED panel operation
 The system uses three Adafruit_IS31FL3731 LED light panels. These panels contain 16 rows and 9 columns of LED’s. Each LED can be turned on or off individually. The panels contain 8 pages of memory, i.e. 8 grids of patterns can be saved and controlled as pages of patterns.
