@@ -3,3 +3,4 @@ Welcome to the HERBs wiki!
 Contents:
 
 [Software documentation](https://github.com/LurLab-UCI/HERBs/wiki/General-Software-Documentation)
+[2AFC GUI documentation](https://github.com/LurLab-UCI/HERBs/wiki/2AFC-documentation)
