@@ -131,3 +131,8 @@ To produce a sinewave all the samples are sent to DAC0 or DAC1 at a certain rate
 The table in graph form:
 ![image](https://user-images.githubusercontent.com/59070425/234400408-b736237d-b489-404a-ac03-f1a157770bc4.png)
 
+The samples are not explicitly written to the DAC but are transferred via DMA (Direct Memory Access). The DMA cycle (32 samples in this case) repeats and continues until it is stopped by a command.
+Noise is produced in a similar fashion. The signal table is now larger, 8192 samples of random values and the sampling rate is set to 3 kHz. The noise signal repeats after every 8192 samples and as a result is periodic.
+
+7. Arduino MEGA to DUE communication
+Communication follows the logic below:
