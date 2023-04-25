@@ -2,7 +2,7 @@
 2.	Upload scripts to Arduino MEGA
 3.	Upload scripts to Arduino DUE
 4.	In MATLAB cd to the folder containing all HERBs code (launching the GUI will automatically add the relevant folders to your path) and type in the command line the following to launch: 
-a.	for 2AFC type '>> HERBs_2AFC'
-b.	for GNG type '>> HERBs_GoNoGo'
-c.	for passive perception type '>> HERBs_Sensory_Stimulus'
+a.	for 2AFC type `>> HERBs_2AFC`
+b.	for GNG type `>> HERBs_GoNoGo`
+c.	for passive perception type `>> HERBs_Sensory_Stimulus`
 5.	To launch applications without MATLAB installation, first install Runtime then launch the appropriate .exe file (see more instructions in Software documentation).
