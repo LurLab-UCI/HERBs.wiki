@@ -128,3 +128,6 @@ void CreateSineWaveTable0() {
 Two tables are generated, one for DAC0 and one for DAC1.
 To produce a sinewave all the samples are sent to DAC0 or DAC1 at a certain rate (at about 64 kHz to produce 2 kHz tone and about 1 MHz to produce 32 kHz tone). that determines the final output frequency of the signal.
 
+The table in graph form:
+![image](https://user-images.githubusercontent.com/59070425/234400408-b736237d-b489-404a-ac03-f1a157770bc4.png)
+
