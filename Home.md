@@ -2,7 +2,8 @@ Welcome to the HERBs wiki!
 
 Contents:
 
-* [Installation](https://github.com/LurLab-UCI/HERBs/wiki/Installation-and-getting-started)
+* [Software Installation](https://github.com/LurLab-UCI/HERBs/wiki/Installation-and-getting-started)
+* [Electrical hardware build instructions](https://github.com/LurLab-UCI/HERBs/wiki/Electrical-hardware-build-instructions)
 * [Software documentation](https://github.com/LurLab-UCI/HERBs/wiki/General-Software-Documentation)
 * [2AFC GUI documentation](https://github.com/LurLab-UCI/HERBs/wiki/2AFC-documentation)
 * [GNG GUI Documentation](https://github.com/LurLab-UCI/HERBs/wiki/GNG-GUI-Documentation)
