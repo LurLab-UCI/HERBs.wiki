@@ -4,3 +4,4 @@ Contents:
 
 * [Software documentation](https://github.com/LurLab-UCI/HERBs/wiki/General-Software-Documentation)
 * [2AFC GUI documentation](https://github.com/LurLab-UCI/HERBs/wiki/2AFC-documentation)
+* [GNG GUI Documentation](https://github.com/LurLab-UCI/HERBs/wiki/GNG-GUI-Documentation)
