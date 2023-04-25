@@ -135,4 +135,37 @@ The samples are not explicitly written to the DAC but are transferred via DMA (D
 Noise is produced in a similar fashion. The signal table is now larger, 8192 samples of random values and the sampling rate is set to 3 kHz. The noise signal repeats after every 8192 samples and as a result is periodic.
 
 7. Arduino MEGA to DUE communication
-Communication follows the logic below:
+
+```
+Wire.beginTransmission(9); // transmit to device #9
+Wire.write(lrflag);              // sends x 
+Wire.write(freq);              // sends y 
+Wire.write(skip);              // sends skip 
+Wire.endTransmission();    // stop transmitting
+```
+
+When serial transmission from MEGA is detected, the DUE uses the following code:
+```
+x = Wire.read();    	// read one byte
+y = Wire.read();   	// read one bye
+skip = Wire.read();     // read one bye
+
+If y = 2 and x = 1  noise on DAC0
+If y = 2 and x != 1  noise on DAC1
+If y != 2  and skip = 1  and x = 1    2kHz   on DAC0
+If y != 2  and skip = 1  and x = 2    2kHz   on DAC1
+If y != 2  and skip = 2  and x = 1    4kHz   on DAC0
+If y != 2  and skip = 2  and x = 2    4kHz   on DAC1
+If y != 2  and skip = 3  and x = 1    6kHz   on DAC0
+If y != 2  and skip = 3  and x = 2    6kHz   on DAC1
+If y != 2  and skip = 4  and x = 1    8kHz   on DAC0
+If y != 2  and skip = 4  and x = 2    8kHz   on DAC1
+If y != 2  and skip = 6  and x = 1    12kHz   on DAC0
+If y != 2  and skip = 6  and x = 2    12kHz   on DAC1
+If y != 2  and skip = 8  and x = 1    16kHz   on DAC0
+If y != 2  and skip = 8  and x = 2    416Hz   on DAC1
+If y != 2  and skip = 12  and x = 1    24kHz   on DAC0
+If y != 2  and skip = 12  and x = 2    24kHz   on DAC1
+If y != 2  and skip = 16  and x = 1    32kHz   on DAC0
+If y != 2  and skip = 16  and x = 2    32kHz   on DAC1
+```
