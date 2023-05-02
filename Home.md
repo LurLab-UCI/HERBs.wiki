@@ -2,6 +2,7 @@ Welcome to the HERBs wiki!
 
 Contents:
 
+* [Parts list](https://github.com/LurLab-UCI/HERBs/wiki/Parts-list)
 * [Software Installation](https://github.com/LurLab-UCI/HERBs/wiki/Installation-and-getting-started)
 * [Electrical hardware build instructions](https://github.com/LurLab-UCI/HERBs/wiki/Electrical-hardware-build-instructions)
 * [Mechanical hardware build instructions](https://github.com/LurLab-UCI/HERBs/wiki/Mechanical-hardware-build-instructions)
