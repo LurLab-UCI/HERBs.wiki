@@ -76,7 +76,7 @@ td
 
 
 
-  | # per rig (GNG) | # per rig (2AFC) | ~ price | cost (GNG) | cost (2AFC) | vendor | part # | link
+  | # per rig (GNG) | # per rig (2AFC) | ~ price (USD) | cost (GNG) | cost (2AFC) | vendor | part # | link
 -- | -- | -- | -- | -- | -- | -- | -- | --
 arduino |   |   |   |   |   |   |   |  
 arduino mega | 1 | 1 | 40.3 | 40.3 | 40.3 | Arduino | A000067 | https://store-usa.arduino.cc/products/arduino-mega-2560-rev3?selectedStore=us
